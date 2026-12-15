@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from "react";
-import cowok from "@/assets/ggs-cowok-libur-latar-foto.png.asset.json";
-import sample from "@/assets/ggs-cowok-contoh-low-fade.png.asset.json";
-import sampleCapster from "@/assets/ggs-cowok-contoh-capster.png.asset.json";
+import cowok from "@/assets/ggs-cowok-libur-latar-foto.png";
+import sample from "@/assets/ggs-cowok-contoh-low-fade.png";
+import sampleCapster from "@/assets/ggs-cowok-contoh-capster.png";
 import { canExportPoster, coverRect, loadPosterImage, POSTER_SIZE, savePoster } from "@/lib/pakem-cowok";
 
 const fieldClass = "mt-1 w-full rounded-xl border border-ink/20 bg-paper px-3 py-2.5 text-sm text-ink focus:outline-rose";
 
 export function PakemCowok() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [photo, setPhoto] = useState(sample.url);
-  const [portrait, setPortrait] = useState(sampleCapster.url);
+  const [photo, setPhoto] = useState(sample);
+  const [portrait, setPortrait] = useState(sampleCapster);
   const [cut, setCut] = useState("Low Fade");
   const [capster, setCapster] = useState("Budi");
   const [position, setPosition] = useState(0);
@@ -28,7 +28,7 @@ export function PakemCowok() {
     setError("");
     async function render() {
       const [frame, main, person] = await Promise.all([
-        loadPosterImage(cowok.url),
+        loadPosterImage(cowok),
         photo ? loadPosterImage(photo) : null,
         portrait ? loadPosterImage(portrait) : null,
         document.fonts.ready,
