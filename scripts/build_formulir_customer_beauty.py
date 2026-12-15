@@ -1,15 +1,12 @@
 """Customer form for the GGS Beauty admin desk: one A4 portrait sheet at 300 dpi (2480x3508).
 Usage: build_formulir_customer_beauty.py NAIL_SLIDE FONTS_DIR OUTDIR
 NAIL_SLIDE is a finished nail slide; its HD logo disc is lifted for the header.
-Every Beauty treatment from harga_promo.py is printed with a tick box under its section title, in three balanced columns, without prices;
-payment methods are tick boxes too, so only the customer details and the total are written by hand. Wording is in the constants below.
+The treatments are a blank numbered table (treatment, price, discount percent, amount) that the admin writes by hand, no printed list or prices;
+payment methods and promo are tick boxes. Wording is in the constants below.
 """
 import sys
-from itertools import combinations
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-sys.path.insert(0, str(Path(__file__).parent))
-from harga_promo import SLIDES
 
 W, H, M, GAP = 2480, 3508, 110, 50
 PAPER, ROSE, WINE, GOLD, INK, CARD, SOFT = (255, 252, 250), (194, 24, 91), (84, 16, 46), (176, 132, 56), (40, 30, 34), (255, 255, 255), (250, 236, 240)
@@ -17,21 +14,11 @@ LOGO_C, LOGO_R, LOGO_D = (309.55, 297.81), 167.3, 230   # HD logo circle on the 
 FIELDS = (('No. Formulir', 'Tanggal', 'Jam Datang'), ('Nama Customer', 'Nomor HP', 'Ditangani Oleh'))
 BAYAR = ('Tunai', 'QRIS', 'Transfer', 'Debit')          # payment methods accepted at the cashier
 PROMO = ('Ya', 'Tidak')
-CATATAN = 'Layanan lain / catatan'
+CATATAN = 'Catatan'
 TTD = ('Admin', 'Customer')
-FOOT = 'GGS BEAUTY SALON & SPA  ·  FORMULIR CUSTOMER  ·  CENTANG LAYANAN & CARA BAYAR'
-HEAD_U, SEP_U, ROW_MAX = 1.35, 0.45, 60                 # section title height and gap between sections, in rows
-
-def bagian():
-    return [(title, [n for n, *_ in rows]) for _, secs in SLIDES for title, rows in secs]
-
-def tinggi(secs):
-    return sum(HEAD_U + len(r) for _, r in secs) + SEP_U * (len(secs) - 1)
-
-def kolom(secs):
-    """Split the sections, in order, into three columns of the most even height."""
-    best = min(combinations(range(1, len(secs)), 2), key=lambda c: max(tinggi(secs[:c[0]]), tinggi(secs[c[0]:c[1]]), tinggi(secs[c[1]:])))
-    return secs[:best[0]], secs[best[0]:best[1]], secs[best[1]:]
+FOOT = 'GGS BEAUTY SALON & SPA  ·  FORMULIR CUSTOMER  ·  SERAHKAN KE KASIR'
+KOLOM = (('NO', 130), ('LAYANAN', 960), ('HARGA (Rp)', 390), ('DISKON', 260), ('JUMLAH (Rp)', 520))   # table columns: heading, width (sum = sheet width minus margins)
+BARIS, HEAD_H, GRID = 14, 84, (190, 160, 172)           # blank rows, heading height, grid colour
 
 def main():
     nail_path, fonts_dir, outdir = sys.argv[1:4]
@@ -76,40 +63,30 @@ def main():
             d.text((x, y + 48), label, font=font(38, 700), fill=WINE, anchor='ls')
             d.line((x + d.textlength(label, font=font(38, 700)) + 20, y + 54, x + cw, y + 54), fill=INK, width=3)
         y += 100
-    # treatments
+    # blank treatment table, filled in by hand
     y += 20
-    d.rounded_rectangle((M, y, W - M, y + 76), radius=38, fill=WINE)
-    d.text((M + 40, y + 38), 'LAYANAN', font=font(36, 800), fill=CARD, anchor='lm')
-    d.text((W - M - 40, y + 38), 'centang layanan yang diambil', font=font(32, 600), fill=CARD, anchor='rm')
-    top = y + 76 + 24
+    top = y
     bottom = H - 60 - 250 - 40 - 130 - 3 * 88 - 30
-    cols = kolom(bagian())
-    row_h = min(ROW_MAX, int((bottom - top) / max(tinggi(c) for c in cols)))
-    assert row_h >= 48, f'treatment rows too small to tick: {row_h}'
-    fs = round(row_h * 0.6)
-    for i, secs in enumerate(cols):
-        x, yy = M + i * (cw + GAP), top
-        for title, names in secs:
-            hh = round(HEAD_U * row_h)
-            d.rounded_rectangle((x, yy + 6, x + cw, yy + hh - 8), radius=12, fill=SOFT)
-            d.text((x + 20, yy + hh // 2 - 1), title.upper(), font=font(round(fs * 0.9), 800), fill=ROSE, anchor='lm')
-            yy += hh
-            for n in names:
-                b = round(row_h * 0.68)
-                centang(x + 8, yy + row_h // 2, b)
-                f = fs
-                while d.textlength(n, font=font(f, 500)) > cw - b - 34: f -= 1
-                assert f >= fs - 6, f'treatment name too long for its column: {n}'
-                d.text((x + b + 28, yy + row_h // 2), n, font=font(f, 500), fill=INK, anchor='lm')
-                yy += row_h
-            yy += round(SEP_U * row_h)
-        assert yy - round(SEP_U * row_h) <= bottom, f'column {i} runs into the payment block'
-    for i in (1, 2):
-        x = M + i * (cw + GAP) - GAP // 2
-        d.line((x, top, x, bottom - 10), fill=(225, 205, 212), width=2)
+    row_h = (bottom - top - HEAD_H) // BARIS
+    assert row_h >= 100, f'table rows too low to write in: {row_h}'
+    xs = [M]
+    for _, w in KOLOM: xs.append(xs[-1] + w)
+    assert xs[-1] == W - M, f'table columns do not fill the sheet: {xs[-1]}'
+    end = top + HEAD_H + BARIS * row_h
+    d.rectangle((M, top, W - M, top + HEAD_H), fill=WINE)
+    for i, (t, _) in enumerate(KOLOM):
+        d.text(((xs[i] + xs[i + 1]) // 2, top + HEAD_H // 2), t, font=font(34, 800), fill=CARD, anchor='mm')
+    for n in range(BARIS):
+        yy = top + HEAD_H + n * row_h
+        if n % 2: d.rectangle((M, yy, W - M, yy + row_h), fill=SOFT)
+        d.text(((xs[0] + xs[1]) // 2, yy + row_h // 2), str(n + 1), font=font(38, 600), fill=WINE, anchor='mm')
+        d.text((xs[4] - 30, yy + row_h // 2), '%', font=font(36, 600), fill=WINE, anchor='rm')
+        d.line((M, yy + row_h, W - M, yy + row_h), fill=GRID, width=2)
+    for x in xs[1:-1]: d.line((x, top + HEAD_H, x, end), fill=GRID, width=2)
+    d.rectangle((M, top, W - M, end), outline=WINE, width=4)
+    bottom = end
     # other treatment, payment, promo, total
-    y = bottom + 10
-    d.line((M, y, W - M, y), fill=WINE, width=4); y += 20
+    y = bottom + 30
     d.text((M + 20, y + 42), CATATAN, font=font(42, 700), fill=WINE, anchor='lm')
     d.line((M + 40 + d.textlength(CATATAN, font=font(42, 700)) + 10, y + 62, W - M - 20, y + 62), fill=INK, width=3)
     y += 88; pilihan(y, 'Cara Bayar', BAYAR)
@@ -130,7 +107,7 @@ def main():
     d.text((W // 2, H - 30), FOOT, font=font(28, 700), fill=CARD, anchor='mm')
 
     out = Path(outdir) / 'ggs-beauty-formulir-customer-a4.png'
-    im.save(out, dpi=(300, 300), optimize=True); print(out, im.size, 'row', row_h, 'font', fs, 'content ends at', y, 'signatures', sy)
+    im.save(out, dpi=(300, 300), optimize=True); print(out, im.size, 'row', row_h, 'content ends at', y, 'signatures', sy)
     im.save(Path(outdir) / 'ggs-beauty-formulir-customer-a4.pdf', resolution=300)
 
 if __name__ == '__main__':
