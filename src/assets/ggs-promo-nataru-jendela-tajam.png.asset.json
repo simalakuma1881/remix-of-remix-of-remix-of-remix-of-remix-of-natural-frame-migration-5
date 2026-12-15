@@ -1,11 +1,11 @@
 {
-  "asset_id": "b7cc3c27-d306-4b99-8ac1-d046b12ec0f7",
-  "content_type": "image/png",
-  "created_at": "2026-12-13T17:04:25Z",
+  "version": 1,
+  "asset_id": "cfa5ac5e-cd88-4679-99a5-442362a433d3",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/cfa5ac5e-cd88-4679-99a5-442362a433d3/ggs-promo-nataru-jendela-tajam.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/cfa5ac5e-cd88-4679-99a5-442362a433d3/ggs-promo-nataru-jendela-tajam.png",
   "original_filename": "ggs-promo-nataru-jendela-tajam.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/b7cc3c27-d306-4b99-8ac1-d046b12ec0f7/ggs-promo-nataru-jendela-tajam.png",
   "size": 6090064,
-  "url": "/__l5e/assets-v1/b7cc3c27-d306-4b99-8ac1-d046b12ec0f7/ggs-promo-nataru-jendela-tajam.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:52Z"
 }

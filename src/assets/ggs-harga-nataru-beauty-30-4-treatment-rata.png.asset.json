@@ -1,11 +1,11 @@
 {
-  "asset_id": "bfe5e6aa-ebb3-4391-9703-6fcec71979a8",
-  "content_type": "image/png",
-  "created_at": "2026-12-13T17:04:25Z",
+  "version": 1,
+  "asset_id": "f2a46d26-f014-457f-84a3-b296f476015b",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/f2a46d26-f014-457f-84a3-b296f476015b/ggs-harga-nataru-beauty-30-4-treatment-rata.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/f2a46d26-f014-457f-84a3-b296f476015b/ggs-harga-nataru-beauty-30-4-treatment-rata.png",
   "original_filename": "ggs-harga-nataru-beauty-30-4-treatment-rata.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/bfe5e6aa-ebb3-4391-9703-6fcec71979a8/ggs-harga-nataru-beauty-30-4-treatment-rata.png",
   "size": 1076937,
-  "url": "/__l5e/assets-v1/bfe5e6aa-ebb3-4391-9703-6fcec71979a8/ggs-harga-nataru-beauty-30-4-treatment-rata.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:49Z"
 }

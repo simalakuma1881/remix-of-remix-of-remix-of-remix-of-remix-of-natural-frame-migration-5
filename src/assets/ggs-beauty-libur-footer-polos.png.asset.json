@@ -1,11 +1,11 @@
 {
-  "asset_id": "9e1fdd6c-1524-4f46-8347-4f04c6b7c81d",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:34Z",
+  "version": 1,
+  "asset_id": "bf2f62c1-38cf-4921-a85b-b6b03f292513",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/bf2f62c1-38cf-4921-a85b-b6b03f292513/ggs-beauty-libur-footer-polos.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/bf2f62c1-38cf-4921-a85b-b6b03f292513/ggs-beauty-libur-footer-polos.png",
   "original_filename": "ggs-beauty-libur-footer-polos.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/9e1fdd6c-1524-4f46-8347-4f04c6b7c81d/ggs-beauty-libur-footer-polos.png",
   "size": 2655591,
-  "url": "/__l5e/assets-v1/9e1fdd6c-1524-4f46-8347-4f04c6b7c81d/ggs-beauty-libur-footer-polos.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:42Z"
 }

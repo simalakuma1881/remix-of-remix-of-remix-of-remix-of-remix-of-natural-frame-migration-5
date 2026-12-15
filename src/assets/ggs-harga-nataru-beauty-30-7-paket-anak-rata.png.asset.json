@@ -1,11 +1,11 @@
 {
-  "asset_id": "70b601c5-7f40-4a09-9210-999120af18fe",
-  "content_type": "image/png",
-  "created_at": "2026-12-13T17:04:25Z",
+  "version": 1,
+  "asset_id": "780eb1c5-8149-4045-99f1-b18a3f812aba",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/780eb1c5-8149-4045-99f1-b18a3f812aba/ggs-harga-nataru-beauty-30-7-paket-anak-rata.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/780eb1c5-8149-4045-99f1-b18a3f812aba/ggs-harga-nataru-beauty-30-7-paket-anak-rata.png",
   "original_filename": "ggs-harga-nataru-beauty-30-7-paket-anak-rata.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/70b601c5-7f40-4a09-9210-999120af18fe/ggs-harga-nataru-beauty-30-7-paket-anak-rata.png",
   "size": 1078644,
-  "url": "/__l5e/assets-v1/70b601c5-7f40-4a09-9210-999120af18fe/ggs-harga-nataru-beauty-30-7-paket-anak-rata.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:50Z"
 }

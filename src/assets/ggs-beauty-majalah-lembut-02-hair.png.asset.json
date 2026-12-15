@@ -1,11 +1,11 @@
 {
-  "asset_id": "30b67f1e-1d8f-4439-aef6-54c21e562929",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:34Z",
+  "version": 1,
+  "asset_id": "d2a20015-52a3-428f-b4b0-10645a16b2e7",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/d2a20015-52a3-428f-b4b0-10645a16b2e7/ggs-beauty-majalah-lembut-02-hair.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/d2a20015-52a3-428f-b4b0-10645a16b2e7/ggs-beauty-majalah-lembut-02-hair.png",
   "original_filename": "ggs-beauty-majalah-lembut-02-hair.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/30b67f1e-1d8f-4439-aef6-54c21e562929/ggs-beauty-majalah-lembut-02-hair.png",
   "size": 4327646,
-  "url": "/__l5e/assets-v1/30b67f1e-1d8f-4439-aef6-54c21e562929/ggs-beauty-majalah-lembut-02-hair.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:44Z"
 }

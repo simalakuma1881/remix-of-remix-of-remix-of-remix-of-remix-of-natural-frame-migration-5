@@ -1,11 +1,11 @@
 {
-  "asset_id": "a2db33d3-84bf-48f1-be38-5190a4777c10",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:37Z",
+  "version": 1,
+  "asset_id": "8ce20356-42fe-498a-8ded-6302a80dbe55",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/8ce20356-42fe-498a-8ded-6302a80dbe55/ggs-beauty-nail-art-full-02.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/8ce20356-42fe-498a-8ded-6302a80dbe55/ggs-beauty-nail-art-full-02.png",
   "original_filename": "ggs-beauty-nail-art-full-02.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/a2db33d3-84bf-48f1-be38-5190a4777c10/ggs-beauty-nail-art-full-02.png",
   "size": 3703145,
-  "url": "/__l5e/assets-v1/a2db33d3-84bf-48f1-be38-5190a4777c10/ggs-beauty-nail-art-full-02.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:45Z"
 }

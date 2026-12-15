@@ -1,11 +1,11 @@
 {
-  "asset_id": "00a39e28-9557-45a7-b575-5aa693c86318",
-  "content_type": "image/png",
-  "created_at": "2026-12-15T03:53:22Z",
+  "version": 1,
+  "asset_id": "831b2a63-e2c6-4c86-82a9-188df663d640",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/831b2a63-e2c6-4c86-82a9-188df663d640/ggs-beauty-loker-terapis-papan-ai.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/831b2a63-e2c6-4c86-82a9-188df663d640/ggs-beauty-loker-terapis-papan-ai.png",
   "original_filename": "ggs-beauty-loker-terapis-papan-ai.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/00a39e28-9557-45a7-b575-5aa693c86318/ggs-beauty-loker-terapis-papan-ai.png",
   "size": 3893265,
-  "url": "/__l5e/assets-v1/00a39e28-9557-45a7-b575-5aa693c86318/ggs-beauty-loker-terapis-papan-ai.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:44Z"
 }

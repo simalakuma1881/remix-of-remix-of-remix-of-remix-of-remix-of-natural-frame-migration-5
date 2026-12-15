@@ -1,11 +1,11 @@
 {
-  "asset_id": "720acc4f-cfed-447e-85cc-9bae4b05bb34",
-  "content_type": "image/png",
-  "created_at": "2026-12-14T04:16:38Z",
+  "version": 1,
+  "asset_id": "a7608c80-765f-4254-aec9-9808c1d0a023",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/a7608c80-765f-4254-aec9-9808c1d0a023/ggs-beauty-nail-art-pita-01.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/a7608c80-765f-4254-aec9-9808c1d0a023/ggs-beauty-nail-art-pita-01.png",
   "original_filename": "ggs-beauty-nail-art-pita-01.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/720acc4f-cfed-447e-85cc-9bae4b05bb34/ggs-beauty-nail-art-pita-01.png",
   "size": 6514610,
-  "url": "/__l5e/assets-v1/720acc4f-cfed-447e-85cc-9bae4b05bb34/ggs-beauty-nail-art-pita-01.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:47Z"
 }

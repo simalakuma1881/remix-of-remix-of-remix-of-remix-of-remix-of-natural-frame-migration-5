@@ -1,11 +1,11 @@
 {
-  "asset_id": "8f96b083-0eb9-458f-82b6-8b485e5aa286",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:34Z",
+  "version": 1,
+  "asset_id": "71757d76-67ae-489e-8c8b-46f2d3a1542d",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/71757d76-67ae-489e-8c8b-46f2d3a1542d/ggs-beauty-harga-promo-7-paket-anak.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/71757d76-67ae-489e-8c8b-46f2d3a1542d/ggs-beauty-harga-promo-7-paket-anak.png",
   "original_filename": "ggs-beauty-harga-promo-7-paket-anak.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/8f96b083-0eb9-458f-82b6-8b485e5aa286/ggs-beauty-harga-promo-7-paket-anak.png",
   "size": 614708,
-  "url": "/__l5e/assets-v1/8f96b083-0eb9-458f-82b6-8b485e5aa286/ggs-beauty-harga-promo-7-paket-anak.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:43Z"
 }

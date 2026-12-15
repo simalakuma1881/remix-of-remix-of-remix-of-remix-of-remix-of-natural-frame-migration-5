@@ -1,11 +1,11 @@
 {
-  "asset_id": "039ab452-6682-45fc-9caa-ba723096d3e8",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:36Z",
+  "version": 1,
+  "asset_id": "3f084268-f8c5-479c-95cc-232299e9b6e6",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/3f084268-f8c5-479c-95cc-232299e9b6e6/ggs-beauty-nail-art-04-kulit-bersih.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/3f084268-f8c5-479c-95cc-232299e9b6e6/ggs-beauty-nail-art-04-kulit-bersih.png",
   "original_filename": "ggs-beauty-nail-art-04-kulit-bersih.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/039ab452-6682-45fc-9caa-ba723096d3e8/ggs-beauty-nail-art-04-kulit-bersih.png",
   "size": 3478695,
-  "url": "/__l5e/assets-v1/039ab452-6682-45fc-9caa-ba723096d3e8/ggs-beauty-nail-art-04-kulit-bersih.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:45Z"
 }

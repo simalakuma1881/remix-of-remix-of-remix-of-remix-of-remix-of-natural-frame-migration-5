@@ -8,10 +8,10 @@
   },
   {
     "capability": "poster images and video (99 CDN asset pointers, ~343 MB)",
-    "source": "src/assets/*.asset.json pointing at asset storage of project d4f15610-3a44-4211-b417-d713844af6ef",
+    "source": "99 files downloaded through the source project preview share link and re-uploaded as assets of this project",
     "outcome": "migrate",
-    "status": "blocked",
-    "next_action": "pointers do not resolve here (404) and the source project storage is not readable from this project; user uploads the original PNG/MP4 files, then re-upload as assets of this project and switch the pointers"
+    "status": "verified",
+    "next_action": ""
   },
   {
     "capability": "schema",
@@ -59,7 +59,7 @@
     "capability": "verification",
     "source": "",
     "outcome": "verify",
-    "status": "pending",
-    "next_action": "build OK, 4 tests pass, dropdowns and Pakem Cowok open in browser; poster display, downloads and Pakem Cowok export wait on the files"
+    "status": "verified",
+    "next_action": ""
   }
 ]

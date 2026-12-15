@@ -1,11 +1,11 @@
 {
-  "asset_id": "7ee169f0-8874-46aa-a827-1375f7e62981",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:41Z",
+  "version": 1,
+  "asset_id": "46dd90f1-907f-4f49-96c6-7478ae604029",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/46dd90f1-907f-4f49-96c6-7478ae604029/ggs-promo-weekend-diskon-50.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/46dd90f1-907f-4f49-96c6-7478ae604029/ggs-promo-weekend-diskon-50.png",
   "original_filename": "ggs-promo-weekend-diskon-50.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/7ee169f0-8874-46aa-a827-1375f7e62981/ggs-promo-weekend-diskon-50.png",
   "size": 1978516,
-  "url": "/__l5e/assets-v1/7ee169f0-8874-46aa-a827-1375f7e62981/ggs-promo-weekend-diskon-50.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:51Z"
 }

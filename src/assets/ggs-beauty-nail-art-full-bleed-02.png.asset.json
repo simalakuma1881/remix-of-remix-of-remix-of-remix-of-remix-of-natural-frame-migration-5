@@ -1,11 +1,11 @@
 {
-  "asset_id": "96346b70-958b-4068-b69c-f76a906d4926",
-  "content_type": "image/png",
-  "created_at": "2026-12-12T19:04:37Z",
+  "version": 1,
+  "asset_id": "0c4b4821-b980-4da9-bffa-407b63f8c2aa",
+  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
+  "url": "/__l5e/assets-v1/0c4b4821-b980-4da9-bffa-407b63f8c2aa/ggs-beauty-nail-art-full-bleed-02.png",
+  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/0c4b4821-b980-4da9-bffa-407b63f8c2aa/ggs-beauty-nail-art-full-bleed-02.png",
   "original_filename": "ggs-beauty-nail-art-full-bleed-02.png",
-  "project_id": "d4f15610-3a44-4211-b417-d713844af6ef",
-  "r2_key": "a/v1/d4f15610-3a44-4211-b417-d713844af6ef/96346b70-958b-4068-b69c-f76a906d4926/ggs-beauty-nail-art-full-bleed-02.png",
   "size": 6291607,
-  "url": "/__l5e/assets-v1/96346b70-958b-4068-b69c-f76a906d4926/ggs-beauty-nail-art-full-bleed-02.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-15T17:28:45Z"
 }
