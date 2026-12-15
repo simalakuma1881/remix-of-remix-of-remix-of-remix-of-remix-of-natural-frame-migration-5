@@ -1,7 +1,7 @@
 """Nail art order slip for the cashier: two identical A5 slips side by side on one A4 landscape sheet at 300 dpi (3508x2480), cut down the middle.
 Usage: build_nota_nail_beauty.py NAIL_SLIDE FONTS_DIR OUTDIR
 NAIL_SLIDE is a finished nail slide; its HD logo disc is lifted for the slip header.
-Row names come from harga_promo.py (Nail tab plus the children's nail art row); no prices are printed, the price, quantity and amount columns are blank lines filled in by hand. Slip wording is in the constants below.
+Row names come from harga_promo.py (Nail tab plus the children's nail art row); no prices are printed, the price, discount percent, quantity and amount columns are blank lines filled in by hand. Slip wording is in the constants below.
 """
 import sys
 from pathlib import Path
@@ -57,11 +57,11 @@ def main():
             lx = x + d.textlength(label, font=font(36, 700)) + 20
             d.line((lx, y + 50, x + half, y + 50), fill=INK, width=3)
         y += 96
-    # table: tick box, treatment, then blank price, quantity and amount lines
-    c_box, c_name, c_price, c_qty, c_sum = M + 20, M + 100, 880, 1210, 1340
+    # table: tick box, treatment, then blank price, discount percent, quantity and amount lines
+    c_box, c_name, c_price, c_disc, c_qty, c_sum = M + 20, M + 100, 810, 1060, 1235, 1360
     y += 20
     d.rounded_rectangle((M, y, NW - M, y + 76), radius=38, fill=WINE)
-    for x, t, a in ((c_name, 'LAYANAN', 'lm'), (c_price + 130, 'HARGA', 'mm'), (c_qty + 50, 'JML', 'mm'), (NW - M - 30, 'JUMLAH (Rp)', 'rm')):
+    for x, t, a in ((c_name, 'LAYANAN', 'lm'), (c_price + 110, 'HARGA', 'mm'), (c_disc + 70, 'DISKON', 'mm'), (c_qty + 45, 'JML', 'mm'), (NW - M - 30, 'JUMLAH (Rp)', 'rm')):
         d.text((x, y + 38), t, font=font(32, 800), fill=CARD, anchor=a)
     y += 76
     for i, (name, price) in enumerate(rows + [('', '')] * KOSONG):
@@ -71,8 +71,10 @@ def main():
             d.text((c_name, y + ROW_H // 2), name, font=font(38, 600), fill=INK, anchor='lm')
         else:
             d.line((c_name, y + 64, c_price - 40, y + 64), fill=INK, width=2)
-        d.line((c_price, y + 64, c_price + 260, y + 64), fill=INK, width=2)
-        d.line((c_qty, y + 64, c_qty + 100, y + 64), fill=INK, width=2)
+        d.line((c_price, y + 64, c_price + 220, y + 64), fill=INK, width=2)
+        d.line((c_disc, y + 64, c_disc + 95, y + 64), fill=INK, width=2)
+        d.text((c_disc + 105, y + 66), '%', font=font(34, 600), fill=WINE, anchor='ls')
+        d.line((c_qty, y + 64, c_qty + 90, y + 64), fill=INK, width=2)
         d.line((c_sum, y + 64, NW - M - 20, y + 64), fill=INK, width=2)
         y += ROW_H
     d.line((M, y, NW - M, y), fill=WINE, width=4)

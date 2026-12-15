@@ -125,7 +125,7 @@ const SOP: Poster[] = [
 ];
 
 const NOTA: Poster[] = [
-  { label: "Nota Nail Art", src: notaNail, file: "ggs-beauty-nota-nail-art-A4.png", width: 3508, height: 2480, alt: "Nota nail art GGS Beauty untuk kasir, lembar A4 mendatar berisi dua nota yang dipotong di tengah: No. Nota, tanggal, pelanggan, nail artist, daftar layanan nail dengan kotak centang, kolom harga, jumlah dan total dikosongkan untuk diisi tangan, promo ya atau tidak, diskon, total bayar, serta tanda tangan nail artist dan kasir" },
+  { label: "Nota Nail Art", src: notaNail, file: "ggs-beauty-nota-nail-art-A4.png", width: 3508, height: 2480, alt: "Nota nail art GGS Beauty untuk kasir, lembar A4 mendatar berisi dua nota yang dipotong di tengah: No. Nota, tanggal, pelanggan, nail artist, daftar layanan nail dengan kotak centang, kolom harga, diskon persen, jumlah dan total dikosongkan untuk diisi tangan, promo ya atau tidak, diskon, total bayar, serta tanda tangan nail artist dan kasir" },
 ];
 
 const GROUPS = [
