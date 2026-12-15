@@ -85,8 +85,6 @@ def main():
     for t in ('Ya', 'Tidak'):
         d.rounded_rectangle((x, y + 7, x + 46, y + 53), radius=8, outline=ROSE, width=4)
         d.text((x + 62, y + 30), t, font=font(38, 600), fill=INK, anchor='lm'); x += 62 + d.textlength(t, font=font(38, 600)) + 50
-    d.text((c_price, y + 30), 'Diskon  Rp', font=font(38, 700), fill=WINE, anchor='lm')
-    d.line((c_price + 220, y + 50, NW - M - 20, y + 50), fill=INK, width=3)
     y += 84
     d.rounded_rectangle((M, y, NW - M, y + 120), radius=30, outline=ROSE, width=6, fill=CARD)
     d.text((M + 40, y + 60), 'TOTAL BAYAR', font=font(46, 800), fill=ROSE, anchor='lm')
