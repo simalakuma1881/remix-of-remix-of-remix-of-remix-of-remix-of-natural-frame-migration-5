@@ -54,6 +54,7 @@ TANGGUNG = ('Tanggung Jawab & Sanksi', 'Tanggung jawab pekerjaan, larangan selam
     ('C', 'SANKSI DAN EVALUASI', (
         'Teguran lisan.',
         'Teguran tertulis.',
+        'Jika teguran masih diabaikan: denda berupa nominal uang sesuai kesalahan yang dilakukan.',
         'Surat peringatan sesuai tingkat pelanggaran.',
         'Evaluasi kinerja dan pembinaan.',
         'Tindakan lanjutan sesuai peraturan perusahaan dan ketentuan ketenagakerjaan yang berlaku.'),
@@ -222,7 +223,7 @@ def main():
     pages.append(('kata-sapaan', img, y - 44))
 
     # sheet 4: responsibilities, prohibitions, sanctions
-    pages.append(rules(TANGGUNG, 58, 26))
+    pages.append(rules(TANGGUNG, 55, 18))
 
     for slug, img, end in pages:
         assert end < H - 160, f'{slug} overflows the sheet: {end}'
