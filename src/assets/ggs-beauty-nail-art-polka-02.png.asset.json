@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "670304c5-e735-461b-a143-c29cb252165c",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/670304c5-e735-461b-a143-c29cb252165c/ggs-beauty-nail-art-polka-02.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/670304c5-e735-461b-a143-c29cb252165c/ggs-beauty-nail-art-polka-02.png",
-  "original_filename": "ggs-beauty-nail-art-polka-02.png",
-  "size": 5943762,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:47Z"
+  "created_at": "2026-12-15T17:28:47Z",
+  "original_filename": "ggs-beauty-nail-art-polka-02.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/670304c5-e735-461b-a143-c29cb252165c/ggs-beauty-nail-art-polka-02.png",
+  "size": 5943762,
+  "url": "/__l5e/assets-v1/670304c5-e735-461b-a143-c29cb252165c/ggs-beauty-nail-art-polka-02.png",
+  "version": 1
 }

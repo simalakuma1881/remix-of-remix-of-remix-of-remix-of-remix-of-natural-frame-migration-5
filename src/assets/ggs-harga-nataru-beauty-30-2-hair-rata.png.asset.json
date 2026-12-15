@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "e1f49dab-eff7-49ab-b2eb-48115dd0b3bc",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/e1f49dab-eff7-49ab-b2eb-48115dd0b3bc/ggs-harga-nataru-beauty-30-2-hair-rata.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/e1f49dab-eff7-49ab-b2eb-48115dd0b3bc/ggs-harga-nataru-beauty-30-2-hair-rata.png",
-  "original_filename": "ggs-harga-nataru-beauty-30-2-hair-rata.png",
-  "size": 1028681,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:49Z"
+  "created_at": "2026-12-15T17:28:49Z",
+  "original_filename": "ggs-harga-nataru-beauty-30-2-hair-rata.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/e1f49dab-eff7-49ab-b2eb-48115dd0b3bc/ggs-harga-nataru-beauty-30-2-hair-rata.png",
+  "size": 1028681,
+  "url": "/__l5e/assets-v1/e1f49dab-eff7-49ab-b2eb-48115dd0b3bc/ggs-harga-nataru-beauty-30-2-hair-rata.png",
+  "version": 1
 }

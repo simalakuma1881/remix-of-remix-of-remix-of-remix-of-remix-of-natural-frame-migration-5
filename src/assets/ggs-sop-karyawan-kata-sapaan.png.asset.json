@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "e98863d4-86d2-402d-abaf-b6a98b5e9f06",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/e98863d4-86d2-402d-abaf-b6a98b5e9f06/ggs-sop-karyawan-kata-sapaan.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/e98863d4-86d2-402d-abaf-b6a98b5e9f06/ggs-sop-karyawan-kata-sapaan.png",
-  "original_filename": "ggs-sop-karyawan-kata-sapaan.png",
-  "size": 658567,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:52Z"
+  "created_at": "2026-12-15T17:28:52Z",
+  "original_filename": "ggs-sop-karyawan-kata-sapaan.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/e98863d4-86d2-402d-abaf-b6a98b5e9f06/ggs-sop-karyawan-kata-sapaan.png",
+  "size": 658567,
+  "url": "/__l5e/assets-v1/e98863d4-86d2-402d-abaf-b6a98b5e9f06/ggs-sop-karyawan-kata-sapaan.png",
+  "version": 1
 }

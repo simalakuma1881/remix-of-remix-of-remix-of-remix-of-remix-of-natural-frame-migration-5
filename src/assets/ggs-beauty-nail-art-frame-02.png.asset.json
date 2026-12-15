@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "2ac6f2d9-8811-4a70-8394-b0b9b307e9bc",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/2ac6f2d9-8811-4a70-8394-b0b9b307e9bc/ggs-beauty-nail-art-frame-02.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/2ac6f2d9-8811-4a70-8394-b0b9b307e9bc/ggs-beauty-nail-art-frame-02.png",
-  "original_filename": "ggs-beauty-nail-art-frame-02.png",
-  "size": 5710706,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:45Z"
+  "created_at": "2026-12-15T17:28:45Z",
+  "original_filename": "ggs-beauty-nail-art-frame-02.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/2ac6f2d9-8811-4a70-8394-b0b9b307e9bc/ggs-beauty-nail-art-frame-02.png",
+  "size": 5710706,
+  "url": "/__l5e/assets-v1/2ac6f2d9-8811-4a70-8394-b0b9b307e9bc/ggs-beauty-nail-art-frame-02.png",
+  "version": 1
 }

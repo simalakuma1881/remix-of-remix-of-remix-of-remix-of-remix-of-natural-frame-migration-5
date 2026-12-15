@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "3a19b2a7-ef4e-43d3-b964-8c509a342e82",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/3a19b2a7-ef4e-43d3-b964-8c509a342e82/ggs-story-reservasi-nail-menyatu-halus.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/3a19b2a7-ef4e-43d3-b964-8c509a342e82/ggs-story-reservasi-nail-menyatu-halus.png",
-  "original_filename": "ggs-story-reservasi-nail-menyatu-halus.png",
-  "size": 2975473,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:52Z"
+  "created_at": "2026-12-15T17:28:52Z",
+  "original_filename": "ggs-story-reservasi-nail-menyatu-halus.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/3a19b2a7-ef4e-43d3-b964-8c509a342e82/ggs-story-reservasi-nail-menyatu-halus.png",
+  "size": 2975473,
+  "url": "/__l5e/assets-v1/3a19b2a7-ef4e-43d3-b964-8c509a342e82/ggs-story-reservasi-nail-menyatu-halus.png",
+  "version": 1
 }

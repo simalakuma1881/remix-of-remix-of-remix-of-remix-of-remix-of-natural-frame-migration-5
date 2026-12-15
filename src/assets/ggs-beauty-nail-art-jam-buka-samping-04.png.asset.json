@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "d11ebaf5-406e-4a26-8316-e98868cb46d2",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/d11ebaf5-406e-4a26-8316-e98868cb46d2/ggs-beauty-nail-art-jam-buka-samping-04.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/d11ebaf5-406e-4a26-8316-e98868cb46d2/ggs-beauty-nail-art-jam-buka-samping-04.png",
-  "original_filename": "ggs-beauty-nail-art-jam-buka-samping-04.png",
-  "size": 5333080,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:46Z"
+  "created_at": "2026-12-15T17:28:46Z",
+  "original_filename": "ggs-beauty-nail-art-jam-buka-samping-04.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/d11ebaf5-406e-4a26-8316-e98868cb46d2/ggs-beauty-nail-art-jam-buka-samping-04.png",
+  "size": 5333080,
+  "url": "/__l5e/assets-v1/d11ebaf5-406e-4a26-8316-e98868cb46d2/ggs-beauty-nail-art-jam-buka-samping-04.png",
+  "version": 1
 }

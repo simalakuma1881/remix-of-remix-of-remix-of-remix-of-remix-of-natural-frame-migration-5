@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "b9afdaf7-9c99-4c3b-b9c2-48ff6b534895",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/b9afdaf7-9c99-4c3b-b9c2-48ff6b534895/ggs-cowok-libur-latar-foto.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/b9afdaf7-9c99-4c3b-b9c2-48ff6b534895/ggs-cowok-libur-latar-foto.png",
-  "original_filename": "ggs-cowok-libur-latar-foto.png",
-  "size": 1783343,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:49Z"
+  "created_at": "2026-12-15T17:28:49Z",
+  "original_filename": "ggs-cowok-libur-latar-foto.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/b9afdaf7-9c99-4c3b-b9c2-48ff6b534895/ggs-cowok-libur-latar-foto.png",
+  "size": 1783343,
+  "url": "/__l5e/assets-v1/b9afdaf7-9c99-4c3b-b9c2-48ff6b534895/ggs-cowok-libur-latar-foto.png",
+  "version": 1
 }

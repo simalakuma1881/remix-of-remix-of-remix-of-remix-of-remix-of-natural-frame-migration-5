@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "b3e31fde-378e-476c-ae9c-c893a8bd969f",
-  "project_id": "d53abe10-d659-4099-96c8-bd55817cbc8e",
-  "url": "/__l5e/assets-v1/b3e31fde-378e-476c-ae9c-c893a8bd969f/ggs-beauty-cbd-creambath-lega.png",
-  "r2_key": "a/v1/d53abe10-d659-4099-96c8-bd55817cbc8e/b3e31fde-378e-476c-ae9c-c893a8bd969f/ggs-beauty-cbd-creambath-lega.png",
-  "original_filename": "ggs-beauty-cbd-creambath-lega.png",
-  "size": 5154758,
   "content_type": "image/png",
-  "created_at": "2026-12-15T17:28:43Z"
+  "created_at": "2026-12-15T17:28:43Z",
+  "original_filename": "ggs-beauty-cbd-creambath-lega.png",
+  "project_id": "5ad2d15c-9645-4af0-adc4-8109bf46e0dc",
+  "r2_key": "a/v1/5ad2d15c-9645-4af0-adc4-8109bf46e0dc/b3e31fde-378e-476c-ae9c-c893a8bd969f/ggs-beauty-cbd-creambath-lega.png",
+  "size": 5154758,
+  "url": "/__l5e/assets-v1/b3e31fde-378e-476c-ae9c-c893a8bd969f/ggs-beauty-cbd-creambath-lega.png",
+  "version": 1
 }
