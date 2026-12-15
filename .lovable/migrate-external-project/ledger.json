@@ -1,0 +1,65 @@
+[
+  {
+    "capability": "code",
+    "source": "github: samoni161562/remix-of-remix-of-remix-of-remix-of-remix-of-natural-frame-migration-5 (same TanStack Start template)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "poster images and video (99 CDN asset pointers, ~343 MB)",
+    "source": "src/assets/*.asset.json pointing at asset storage of project d4f15610-3a44-4211-b417-d713844af6ef",
+    "outcome": "migrate",
+    "status": "blocked",
+    "next_action": "pointers do not resolve here (404) and the source project storage is not readable from this project; user uploads the original PNG/MP4 files, then re-upload as assets of this project and switch the pointers"
+  },
+  {
+    "capability": "schema",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "auth identities and authorization",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "none (Pakem Cowok photos stay in the browser)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers, public endpoints, callbacks, webhooks, schedules, secrets",
+    "source": "none detected (only a Google Fonts link; NAIL_*/SYARAT_*/PHOTO are local poster-script inputs)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "source project published URL unknown",
+    "outcome": "user_action",
+    "status": "pending",
+    "next_action": "user publishes this project when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "",
+    "outcome": "verify",
+    "status": "pending",
+    "next_action": "build OK, 4 tests pass, dropdowns and Pakem Cowok open in browser; poster display, downloads and Pakem Cowok export wait on the files"
+  }
+]
