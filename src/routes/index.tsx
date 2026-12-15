@@ -40,6 +40,7 @@ import sopSambut from "@/assets/ggs-sop-karyawan-menyambut-pelanggan.png";
 import sopSapaan from "@/assets/ggs-sop-karyawan-kata-sapaan.png";
 import sopTanggung from "@/assets/ggs-sop-karyawan-tanggung-jawab-sanksi.png";
 import contactCenter from "@/assets/ggs-contact-center-beauty-barber.png";
+import notaNail from "@/assets/ggs-beauty-nota-nail-art-a4.png";
 import { PakemCowok } from "@/components/pakem-cowok";
 import { siapkanUnduhan, unduh } from "@/lib/unduh";
 
@@ -123,6 +124,10 @@ const SOP: Poster[] = [
   { label: "Tanggung Jawab & Sanksi", src: sopTanggung, file: "ggs-sop-karyawan-tanggung-jawab-sanksi-A4.png", width: 2480, height: 3508, alt: "SOP karyawan GGS Beauty dan GGS Barber ukuran A4: tanggung jawab pekerjaan (tugas sesuai posisi, tidak memilih-milih pekerjaan, membantu rekan kerja, peralatan dan area kerja bersih, tidak membiarkan pelanggan menunggu tanpa kepastian, karyawan shift yang hari itu belum melayani tamu wajib melayani tamu yang datang setengah jam sebelum jam pulang dan dihitung lembur), larangan selama jam kerja (main HP saat melayani, tidur atau bermalas-malasan, bergosip atau bertengkar), serta sanksi bertahap: teguran lisan, teguran tertulis, denda berupa nominal uang sesuai kesalahan bila teguran masih diabaikan, surat peringatan, evaluasi dan pembinaan, tindakan lanjutan" },
 ];
 
+const NOTA: Poster[] = [
+  { label: "Nota Nail Art", src: notaNail, file: "ggs-beauty-nota-nail-art-A4.png", width: 3508, height: 2480, alt: "Nota nail art GGS Beauty untuk kasir, lembar A4 mendatar berisi dua nota yang dipotong di tengah: No. Nota, tanggal, pelanggan, nail artist, daftar layanan nail dengan kotak centang, kolom harga, jumlah dan total dikosongkan untuk diisi tangan, promo ya atau tidak, diskon, total bayar, serta tanda tangan nail artist dan kasir" },
+];
+
 const GROUPS = [
   { label: "Promo Bersama", posters: PROMO },
   { label: "Harga Beauty", posters: HARGA_BEAUTY },
@@ -133,6 +138,7 @@ const GROUPS = [
   { label: "Contact Center", posters: CONTACT },
   { label: "Papan Ruangan", posters: PAPAN },
   { label: "SOP Karyawan", posters: SOP },
+  { label: "Nota Kasir", posters: NOTA },
 ];
 
 const selectClass =
