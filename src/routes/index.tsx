@@ -41,6 +41,7 @@ import sopSapaan from "@/assets/ggs-sop-karyawan-kata-sapaan.png";
 import sopTanggung from "@/assets/ggs-sop-karyawan-tanggung-jawab-sanksi.png";
 import contactCenter from "@/assets/ggs-contact-center-beauty-barber.png";
 import notaNail from "@/assets/ggs-beauty-nota-nail-art-a4.png";
+import formulirCustomer from "@/assets/ggs-beauty-formulir-customer-a4.png";
 import { PakemCowok } from "@/components/pakem-cowok";
 import { siapkanUnduhan, unduh } from "@/lib/unduh";
 
@@ -125,6 +126,7 @@ const SOP: Poster[] = [
 ];
 
 const NOTA: Poster[] = [
+  { label: "Formulir Customer", src: formulirCustomer, file: "ggs-beauty-formulir-customer-A4.png", width: 2480, height: 3508, alt: "Formulir customer GGS Beauty Salon & Spa untuk admin, lembar A4 tegak: No. formulir, tanggal, jam datang, nama customer, nomor HP, ditangani oleh, semua layanan Beauty dengan kotak centang tanpa harga, layanan lain atau catatan, cara bayar tunai, QRIS, transfer atau debit, promo ya atau tidak, total bayar, serta tanda tangan admin dan customer" },
   { label: "Nota Nail Art", src: notaNail, file: "ggs-beauty-nota-nail-art-A4.png", width: 3508, height: 2480, alt: "Nota nail art GGS Beauty untuk kasir, lembar A4 mendatar berisi dua nota yang dipotong di tengah: No. Nota, tanggal, pelanggan, nail artist, daftar layanan nail dengan kotak centang, kolom harga, diskon persen, jumlah dan total dikosongkan untuk diisi tangan, promo ya atau tidak, total bayar, serta tanda tangan nail artist dan kasir" },
 ];
 
