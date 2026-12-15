@@ -12,7 +12,7 @@ W, H, M = 3508, 2480, 90
 PAPER, ROSE, WINE, GOLD, INK, CARD, SOFT, GRID = (255, 252, 250), (194, 24, 91), (84, 16, 46), (176, 132, 56), (40, 30, 34), (255, 255, 255), (250, 236, 240), (190, 160, 172)
 LOGO_C, LOGO_R, LOGO_D = (309.55, 297.81), 167.3, 200   # HD logo circle on the nail slide, printed size
 FIELDS = ('Hari / Tanggal', 'Admin', 'Lembar ke')
-BAYAR = ('Tunai', 'QRIS', 'Transfer', 'Debit')          # payment methods accepted at the cashier, ticked per customer (two per line)
+BAYAR = ('Tunai', 'QRIS', 'Transfer', 'Debit')          # payment methods accepted at the cashier, ticked per customer (two per line) and totalled in one box each under the table
 # table columns: heading, width (sum = sheet width minus margins); the discount column prints a % sign, the last one the payment tick boxes
 KOLOM = (('NO', 110), ('NAMA CUSTOMER', 560), ('NOMOR HP', 400), ('LAYANAN', 760), ('DITANGANI', 330), ('HARGA (Rp)', 300), ('DISKON', 190), ('TOTAL (Rp)', 320), ('CARA BAYAR', 358))
 K_DISKON, K_BAYAR = 6, 8
@@ -83,10 +83,18 @@ def main():
     # day total
     y = end + 30
     assert y + 110 <= H - 58 - 20, f'day total runs into the footer: {y}'
-    tx = xs[K_DISKON - 2]
+    # one box per payment method, then the day total
+    g, tw = 30, 808
+    bw = (W - 2 * M - tw - g * len(BAYAR)) // len(BAYAR)
+    for j, t in enumerate(BAYAR):
+        x = M + j * (bw + g)
+        d.rounded_rectangle((x, y, x + bw, y + 110), radius=30, outline=WINE, width=4, fill=CARD)
+        d.text((x + 30, y + 55), t, font=font(40, 800), fill=WINE, anchor='lm')
+        d.text((x + 30 + d.textlength(t, font=font(40, 800)) + 20, y + 55), 'Rp', font=font(40, 700), fill=INK, anchor='lm')
+    tx = W - M - tw
     d.rounded_rectangle((tx, y, W - M, y + 110), radius=30, outline=ROSE, width=6, fill=CARD)
-    d.text((tx + 40, y + 55), TOTAL, font=font(46, 800), fill=ROSE, anchor='lm')
-    d.text((tx + 60 + d.textlength(TOTAL, font=font(46, 800)) + 20, y + 55), 'Rp', font=font(46, 800), fill=INK, anchor='lm')
+    d.text((tx + 34, y + 55), TOTAL, font=font(44, 800), fill=ROSE, anchor='lm')
+    d.text((tx + 34 + d.textlength(TOTAL, font=font(44, 800)) + 20, y + 55), 'Rp', font=font(44, 800), fill=INK, anchor='lm')
     d.rectangle((0, H - 58, W, H), fill=ROSE)
     d.text((W // 2, H - 29), FOOT, font=font(26, 700), fill=CARD, anchor='mm')
 
