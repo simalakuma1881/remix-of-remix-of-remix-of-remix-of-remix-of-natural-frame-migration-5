@@ -18,7 +18,7 @@ KOLOM = (('NO', 110), ('NAMA CUSTOMER', 560), ('NOMOR HP', 400), ('LAYANAN', 760
 K_DISKON, K_BAYAR = 6, 8
 BARIS, HEAD_H = 14, 84                                  # customers per sheet, heading height
 TOTAL = 'TOTAL HARI INI'
-FOOT = 'GGS BEAUTY SALON & SPA  ·  FORMULIR CUSTOMER  ·  SATU BARIS UNTUK SATU CUSTOMER'
+FOOT = 'GGS BEAUTY SALON & SPA  ·  FORMULIR CUSTOMER'
 
 def main():
     nail_path, fonts_dir, outdir = sys.argv[1:4]
