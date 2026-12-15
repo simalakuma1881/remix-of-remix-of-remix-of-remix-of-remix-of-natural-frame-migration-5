@@ -46,7 +46,8 @@ TANGGUNG = ('Tanggung Jawab & Sanksi', 'Tanggung jawab pekerjaan, larangan selam
         'Area kerja harus selalu bersih dan rapi.',
         'Periksa kembali peralatan sebelum dan sesudah bekerja.',
         'Dilarang membiarkan pelanggan menunggu tanpa kepastian.',
-        'Setiap karyawan bertanggung jawab atas hasil pekerjaannya.')),
+        'Setiap karyawan bertanggung jawab atas hasil pekerjaannya.',
+        'Karyawan shift yang hari itu belum melayani tamu WAJIB melayani tamu yang datang ½ jam sebelum jam pulang (masuk uang lembur).')),
     ('B', 'LARANGAN SELAMA JAM KERJA', (
         'Dilarang bermain HP untuk kepentingan pribadi saat melayani pelanggan.',
         'Dilarang tidur atau bermalas-malasan saat jam kerja.',
@@ -223,7 +224,7 @@ def main():
     pages.append(('kata-sapaan', img, y - 44))
 
     # sheet 4: responsibilities, prohibitions, sanctions
-    pages.append(rules(TANGGUNG, 55, 18))
+    pages.append(rules(TANGGUNG, 53, 14))
 
     for slug, img, end in pages:
         assert end < H - 160, f'{slug} overflows the sheet: {end}'
