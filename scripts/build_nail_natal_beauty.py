@@ -1,9 +1,10 @@
 """GGS Beauty Christmas "We are open" nail slide, 2160x2880: the full-frame nail identity
 (logo, keylined Beauty wordmark, scalloped footer) from build_nail_beauty.py above its
-`# --- pages` marker, over the owner's Christmas nail photo (enlarged by perbesar_foto.py and used
-untouched), with a Christmas garland hung along the top edge and a few drawn snowflakes by the hours.
+`# --- pages` marker, over the owner's hands-on-tray photo whose nails were repainted by AI image editing to the owner's
+reference Christmas design (French red tips, reindeer, tree, candy cane), enlarged by perbesar_foto.py
+(vertical centering .3), with a Christmas garland along the top edge and a few drawn snowflakes by the hours.
 Environment: as build_nail_beauty.py (BEAUTY_BASE, NAIL_LOGO_FROM, NAIL_FONTS), plus NATAL_PHOTO
-(the enlarged 3:4 photo) and NATAL_GARLAND (AI garland on a flat blue background, keyed out here).
+(the enlarged 3:4 photo) and NATAL_GARLAND (the committed transparent garland cutout, top-left at 0,0).
 Output directory is argv[1] and must end with a slash."""
 import os, math
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_nail_beauty.py')).read()
@@ -11,25 +12,9 @@ exec(src.split('# --- pages')[0])
 
 LINES = ('We are open', '09.00\u201321.00')
 HOURS_AT = (400, 880)                       # empty marble left of the hand
-GARLAND_UP = 95                             # garland lifted past the top edge so it stays a border
 FLAKES = [(120, 700, 46), (690, 720, 34), (95, 1120, 30), (700, 1125, 40), (400, 640, 26)]  # x, y, radius
 PHOTO = os.environ.get('NATAL_PHOTO', '/tmp/natal/photo-x3.png')
-GARLAND = os.environ.get('NATAL_GARLAND', '/tmp/natal/garland.png')
-
-def keyed(path):
-    """Blue-screen key with despill; the baubles hanging at both ends are dropped so they do not
-    sit under the logo and the wordmark."""
-    x = np.asarray(Image.open(path).convert('RGB'), np.float32)
-    r, g, b = x[..., 0], x[..., 1], x[..., 2]
-    other = np.maximum(r, g)
-    alpha = np.clip(1 - (b - other - 20) / 90, 0, 1)
-    x[..., 2] = np.minimum(b, other)
-    h, w = alpha.shape
-    yy, xx = np.mgrid[0:h, 0:w]
-    ends = (xx < .17 * w) | (xx > .88 * w)
-    alpha[ends] *= np.clip((200 - yy[ends]) / 30, 0, 1)   # soft lower edge, no flat cut
-    out = Image.fromarray(np.dstack([x, alpha * 255]).astype(np.uint8), 'RGBA')
-    return out.resize((W, round(h * W / w)), Image.LANCZOS)
+GARLAND = os.environ.get('NATAL_GARLAND', 'src/assets/ggs-beauty-natal-rangkaian-cemara.png')
 
 def snowflake(d, cx, cy, r):
     for k in range(6):
@@ -45,11 +30,8 @@ def snowflake(d, cx, cy, r):
 img = ImageOps.fit(Image.open(PHOTO).convert('RGB'), (W, H), Image.LANCZOS, centering=(.5, .5))
 y, cb, cr = img.convert('YCbCr').split()
 img = Image.merge('YCbCr', (y.filter(ImageFilter.UnsharpMask(radius=.9, percent=100, threshold=2)), cb, cr)).convert('RGB')
-garland = keyed(GARLAND)
-shadow = Image.new('RGBA', garland.size, (40, 20, 20, 255))
-shadow.putalpha(garland.getchannel('A').filter(ImageFilter.GaussianBlur(14)).point(lambda v: v * .35))
-img.paste(shadow, (0, -GARLAND_UP + 14), shadow)
-img.paste(garland, (0, -GARLAND_UP), garland)
+garland = Image.open(GARLAND).convert('RGBA')
+img.paste(garland, (0, 0), garland)
 flakes = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 fd = ImageDraw.Draw(flakes)
 for fx, fy, fr in FLAKES: snowflake(fd, fx, fy, fr)
