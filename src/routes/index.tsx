@@ -36,6 +36,7 @@ import papan1 from "@/assets/ggs-beauty-papan-ruang-terapis-1.png";
 import papan2 from "@/assets/ggs-beauty-papan-ruang-terapis-2.png";
 import papan3 from "@/assets/ggs-beauty-papan-ruang-terapis-3.png";
 import papanNail from "@/assets/ggs-beauty-papan-ruang-nail-art-ilustrasi.png";
+import papanMeniPedi from "@/assets/ggs-beauty-papan-ruang-menipedi.png";
 import sopAturan from "@/assets/ggs-sop-karyawan-aturan-umum.png";
 import sopSambut from "@/assets/ggs-sop-karyawan-menyambut-pelanggan.png";
 import sopSapaan from "@/assets/ggs-sop-karyawan-kata-sapaan.png";
@@ -118,6 +119,7 @@ const PAPAN: Poster[] = [
   { label: "Ruang Terapis 2", src: papan2, file: "ggs-beauty-papan-ruang-terapis-2-HD.png", width: 3543, height: 1417, alt: "Papan pintu GGS Beauty Salon & Spa: Ruang Terapis 2, ukuran cetak 30 × 12 cm, logo Beauty di kiri dan nomor ruangan dalam lingkaran di kanan" },
   { label: "Ruang Terapis 3", src: papan3, file: "ggs-beauty-papan-ruang-terapis-3-HD.png", width: 3543, height: 1417, alt: "Papan pintu GGS Beauty Salon & Spa: Ruang Terapis 3, ukuran cetak 30 × 12 cm, logo Beauty di kiri dan nomor ruangan dalam lingkaran di kanan" },
   { label: "Ruang Nail Art", src: papanNail, file: "ggs-beauty-papan-ruang-nail-art-HD.png", width: 3543, height: 1417, alt: "Papan pintu GGS Beauty Salon & Spa: Ruang Nail Art, ukuran cetak 30 × 12 cm, logo Beauty di kiri dan ilustrasi tangan berkuku merah muda di kanan" },
+  { label: "Ruang MeniPedi", src: papanMeniPedi, file: "ggs-beauty-papan-ruang-menipedi-HD.png", width: 3543, height: 1417, alt: "Papan pintu GGS Beauty Salon & Spa: Ruang MeniPedi, ukuran cetak 30 × 12 cm, logo Beauty di kiri dan ilustrasi tangan berkuku merah di kanan" },
 ];
 
 const SOP: Poster[] = [

@@ -1,4 +1,4 @@
-"""Beauty door signs ("Ruang Terapis N", "Ruang Nail Art"), 30 x 12 cm at 300 dpi (3543x1417), one PNG per room plus a print PDF.
+"""Beauty door signs ("Ruang Terapis N", "Ruang Nail Art", "Ruang MeniPedi"), 30 x 12 cm at 300 dpi (3543x1417), one PNG per room plus a print PDF.
 Usage: build_papan_pintu_beauty.py BASE NAIL_SLIDE FONTS_DIR OUTDIR ILLUSTRATION
 BASE is the finished Beauty poster (paper and footer colours), NAIL_SLIDE a finished nail slide (HD logo disc),
 ILLUSTRATION the AI nail-hand drawing on a plain pale background (asset ggs-beauty-ilustrasi-kuku.png).
@@ -10,7 +10,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 W, H, S = 3543, 1417, 2
 # (big word, room number or None, file slug, big word size)
 SIGNS = (('Terapis', 1, 'ruang-terapis-1', 400), ('Terapis', 2, 'ruang-terapis-2', 400), ('Terapis', 3, 'ruang-terapis-3', 400),
-         ('Nail Art', None, 'ruang-nail-art', 420))
+         ('Nail Art', None, 'ruang-nail-art', 420), ('MeniPedi', None, 'ruang-menipedi', 340))
 NAME, BRAND = 'R U A N G', 'G G S   B E A U T Y   ·   S A L O N   &   S P A'
 PAPER, ROSE, WINE, GOLD = (253, 240, 243), (194, 24, 91), (84, 16, 46), (201, 160, 92)
 LOGO_C, LOGO_R, LOGO_D = (309.55, 297.81), 167.3, 600   # HD logo circle on the nail slide, printed size

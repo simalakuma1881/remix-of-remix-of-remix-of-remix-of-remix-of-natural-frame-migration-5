@@ -108,3 +108,4 @@
 - [x] Nota nail art cetak untuk kasir (A4 mendatar, dua nota per lembar), kolom harga dikosongkan, bisa diunduh di halaman
 - [x] Formulir customer Beauty (cetak, layanan dan cara bayar dicentang) di pilihan Nota Kasir
 - [x] We Are Open Natal: kuku diganti desain Natal baru (French merah, rusa, pohon, candy cane) di tangan dan nampan foto pemilik
+- [x] Papan pintu Ruang MeniPedi, desain dan ukuran sama dengan Ruang Nail Art
