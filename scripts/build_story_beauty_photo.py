@@ -19,9 +19,17 @@ story = ImageOps.fit(photo, (W, SH), method=Image.Resampling.LANCZOS, centering=
 story = tajam(story, 1.2, 50, 2)
 
 # Full, undimmed photo behind the unchanged header artwork; no overlay above it.
-story.paste(logo, (LOGO_BOX[0], LOGO_BOX[1] + TOP + HEADER_DROP), logo)
-story.paste(word_keyline, (WORD_POS[0], WORD_POS[1] + TOP + HEADER_DROP), word_keyline)
-story.paste(word_big, (WORD_POS[0], WORD_POS[1] + TOP + HEADER_DROP), word_big)
+# STORY_LAYOUT=feed (Reels, full screen): header at the feed's inset from the top edge and the
+# footer at the bottom edge at its feed height; the 3:4 grid crop then cuts both off.
+FEED = os.environ.get('STORY_LAYOUT') == 'feed'
+HY = 0 if FEED else TOP + HEADER_DROP
+story.paste(logo, (LOGO_BOX[0], LOGO_BOX[1] + HY), logo)
+story.paste(word_keyline, (WORD_POS[0], WORD_POS[1] + HY), word_keyline)
+story.paste(word_big, (WORD_POS[0], WORD_POS[1] + HY), word_big)
+if FEED:
+    story.paste(base, (0, SH - H), pm)
+    story.save(OUTPUT, optimize=True)
+    sys.exit()
 
 # Original footer, without an added shadow, inside the feed-safe crop; extend only its final
 # colour row through the lower Story interface margin so no contact text sits outside the crop.

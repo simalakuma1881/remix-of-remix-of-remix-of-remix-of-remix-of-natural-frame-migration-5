@@ -113,3 +113,4 @@
 - [x] Story Nataru 30%: foto karyawan bertopi Santa menghias dekorasi dimasukkan ke template Story Beauty 9:16
 - [x] Story Nataru 30%: posisi header disamakan dengan feed pada potongan 3:4
 - [x] Story Nataru: foto diganti dengan karyawan bertopi Santa tampak samping, header tetap setinggi feed
+- [ ] Story Nataru untuk Reels: header dan pita bawah berjarak sama seperti feed di layar penuh (menunggu foto asli topi Santa)
