@@ -12,7 +12,8 @@ from pertajam_foto import tajam
 TOP, SH = 480, 3840
 # Instagram's adjustable profile-grid crop in the owner's screenshot sits 120 px below the
 # mathematical centre; compensate so the visible header keeps the feed design's original inset.
-HEADER_DROP = 120
+# HEADER_DROP=0 puts the header at the feed design's exact inset inside the centred 3:4 crop.
+HEADER_DROP = int(os.environ.get('HEADER_DROP', 120))
 photo = Image.open(os.environ['PHOTO']).convert('RGB')
 story = ImageOps.fit(photo, (W, SH), method=Image.Resampling.LANCZOS, centering=(.5, .5))
 story = tajam(story, 1.2, 50, 2)

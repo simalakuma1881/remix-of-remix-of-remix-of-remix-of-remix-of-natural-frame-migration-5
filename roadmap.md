@@ -111,3 +111,4 @@
 - [x] Papan pintu Ruang MeniPedi, desain dan ukuran sama dengan Ruang Nail Art
 - [x] Nail Art 1: ganti dengan foto kartu Press on Nails GGS Beauty (kuku tempel nude cat eye) pada slot yang sama
 - [x] Story Nataru 30%: foto karyawan bertopi Santa menghias dekorasi dimasukkan ke template Story Beauty 9:16
+- [x] Story Nataru 30%: posisi header disamakan dengan feed pada potongan 3:4
