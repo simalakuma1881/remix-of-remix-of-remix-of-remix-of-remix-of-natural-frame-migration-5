@@ -119,3 +119,4 @@
 - [x] Story Nataru Kuku Natal: foto kuku merah marun motif Natal menggantikan story topi Santa; Story Nataru 30% tetap
 - [x] Sampul highlight Instagram Nail Art: simbol botol kutek lucu di latar pink, di Cewek Terbaru
 - [x] Highlight Nail Art: tanpa bintang (hanya botol kutek, pita dan hati)
+- [x] Highlight Nail Art: ukuran 1:1 dengan pinggiran bulat bergerigi seperti pita bawah, pas di lingkaran highlight
