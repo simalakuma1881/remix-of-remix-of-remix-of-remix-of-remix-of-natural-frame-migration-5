@@ -121,3 +121,4 @@
 - [x] Highlight Nail Art: tanpa bintang (hanya botol kutek, pita dan hati)
 - [x] Highlight Nail Art: ukuran 1:1 dengan pinggiran bulat bergerigi seperti pita bawah, pas di lingkaran highlight
 - [x] Highlight Nail Art: pinggiran bergerigi dikecilkan dengan jarak aman agar tidak terpotong di lingkaran highlight
+- [x] Highlight Nail Art: simbol 3D lebih besar yang tampak keluar dari lingkaran bergerigi
