@@ -115,3 +115,4 @@
 - [x] Story Nataru: foto diganti dengan karyawan bertopi Santa tampak samping, header tetap setinggi feed
 - [x] Story Nataru untuk Reels: pemilik memilih tata letak tetap seperti sebelumnya (poster tidak diubah)
 - [x] Story Nataru: kembali ke foto Diskon 30% Nataru (pemilik: "ini yang benar"), foto topi Santa tampak samping dilepas
+- [x] Story Nataru Topi Santa: foto topi Santa tampak samping dipasang lagi di samping Story Nataru 30%, header dan pita sama dengan feed pada potongan 3:4
