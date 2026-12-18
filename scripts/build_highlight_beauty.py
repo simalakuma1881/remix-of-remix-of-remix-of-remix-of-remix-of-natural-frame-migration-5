@@ -9,9 +9,9 @@ from PIL import Image, ImageDraw, ImageFilter
 
 ICON, OUTPUT = sys.argv[1:3]
 W = 2160
-SIZE = 2000              # edge of the enlarged illustration
+SIZE = 1800              # edge of the enlarged illustration
 RIM = (216, 80, 133)     # deep pink of the Beauty footer ribbon
-DISC_R, BUMPS = 960, 24  # pale disc radius and number of scallops around it
+DISC_R, BUMPS = 840, 24  # pale disc radius (scallops stay whole in a crop down to 85% of the square) and scallop count
 icon = Image.open(ICON).convert('RGB')
 edge = np.asarray(icon)[:20].reshape(-1, 3).mean(0).round().astype(int)
 canvas = Image.new('RGB', (W, W), tuple(int(v) for v in edge))
