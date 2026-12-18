@@ -122,3 +122,4 @@
 - [x] Highlight Nail Art: ukuran 1:1 dengan pinggiran bulat bergerigi seperti pita bawah, pas di lingkaran highlight
 - [x] Highlight Nail Art: pinggiran bergerigi dikecilkan dengan jarak aman agar tidak terpotong di lingkaran highlight
 - [x] Highlight Nail Art: simbol 3D lebih besar yang tampak keluar dari lingkaran bergerigi
+- [x] Highlight Nail Art: lingkaran dilebarkan (pink luar tipis) dan gerigi 3D seperti terobek

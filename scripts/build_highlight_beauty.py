@@ -1,37 +1,53 @@
 """Build a 2160x2160 (1:1) Instagram highlight cover with a pop-out look: a 3D symbol (transparent
-AI cutout, ICON) stands in a pale round window with the Beauty footer's scalloped rim, its top
+AI cutout, ICON) stands in a pale round window torn through a sheet in the Beauty footer pink (scalloped, with a lifted paper edge), its top
 drawn over the rim and its base clipped by it, with a cast shadow, so it seems to come out of the
-circle. Instagram shows a circle cut from the square, so everything stays inside SAFE_R of the
-centre and the deep pink continues to the edges. Usage: build_highlight_beauty.py <icon.png> <out.png>"""
+circle. Instagram shows a circle cut from the square, so the window nearly fills the inscribed circle and the
+deep pink continues to the edges. Usage: build_highlight_beauty.py <icon.png> <out.png>"""
 import math, sys
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 ICON, OUTPUT = sys.argv[1:3]
 W = 2160
-RIM, PALE = (216, 80, 133), (250, 214, 226)   # footer ribbon pink, window pink
-CY, DISC_R, BUMPS = 1160, 760, 24             # window centre row, radius, scallop count
-ICON_H, ICON_TOP = 1520, 225                  # symbol height and top row
-SAFE_R = 918                                  # 85% of the inscribed circle
+RIM, PALE, EDGE = (216, 80, 133), (250, 214, 226), (255, 240, 245)   # footer pink, window pink, torn paper edge
+CY, DISC_R, BUMPS = 1080, 935, 24             # window centre row, radius, scallop count
+ICON_H, ICON_TOP = 1700, 125                  # symbol height and top row
+THICK = 26                                    # width of the torn paper edge
+SAFE_R = 1060                                 # just inside the inscribed circle
 
-# Window mask at 2x for smooth edges: the disc minus one round bump per scallop.
-S = 2
-hole = Image.new('L', (W * S, W * S), 0)
-d = ImageDraw.Draw(hole)
-cx, cy, R = W * S / 2, CY * S, DISC_R * S
-d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=255)
-r = math.pi * DISC_R / BUMPS * S
-for i in range(BUMPS):
-    a = 2 * math.pi * i / BUMPS
-    x, y = cx + R * math.sin(a), cy - R * math.cos(a)
-    d.ellipse((x - r, y - r, x + r, y + r), fill=0)
-hole = hole.resize((W, W), Image.Resampling.LANCZOS)
 
+def window(shrink):
+    """Scalloped window mask (disc minus one round bump per scallop), drawn at 2x for smooth edges."""
+    S = 2
+    m = Image.new('L', (W * S, W * S), 0)
+    d = ImageDraw.Draw(m)
+    cx, cy, R = W * S / 2, CY * S, (DISC_R - shrink) * S
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=255)
+    r = (math.pi * DISC_R / BUMPS + shrink) * S
+    for i in range(BUMPS):
+        a = 2 * math.pi * i / BUMPS
+        x, y = cx + DISC_R * S * math.sin(a), cy - DISC_R * S * math.cos(a)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=0)
+    return m.resize((W, W), Image.Resampling.LANCZOS)
+
+
+def tint(img, colour, mask, strength):
+    img.paste(Image.new('RGB', (W, W), colour), (0, 0), mask.point(lambda v: v * strength))
+
+
+# The rim is a sheet torn open: deep pink face, a pale lifted paper edge, then the window behind it.
+hole, deep = window(0), window(THICK)
 canvas = Image.new('RGB', (W, W), RIM)
-canvas.paste(Image.new('RGB', (W, W), PALE), (0, 0), hole)
-# The rim's shadow falls into the window from the top left, so the window reads as recessed.
-inner = ImageChops.multiply(ImageChops.offset(ImageChops.invert(hole), 26, 34).filter(ImageFilter.GaussianBlur(30)), hole)
-canvas.paste(Image.new('RGB', (W, W), (150, 40, 90)), (0, 0), inner.point(lambda v: v * 0.45))
+# Soft light on the sheet next to the tear, so the edge looks curled up toward the viewer.
+tint(canvas, (240, 130, 170), ImageChops.multiply(hole.filter(ImageFilter.GaussianBlur(40)), ImageChops.invert(hole)), 0.9)
+canvas.paste(Image.new('RGB', (W, W), EDGE), (0, 0), hole)
+# The paper edge is lit from the top left and shaded at the bottom right.
+band = ImageChops.subtract(hole, deep)
+tint(canvas, (236, 170, 195), ImageChops.multiply(ImageChops.offset(deep, -14, -18).filter(ImageFilter.GaussianBlur(8)), band), 0.9)
+canvas.paste(Image.new('RGB', (W, W), PALE), (0, 0), deep)
+# The torn sheet's shadow falls into the window, so the window reads as far behind it.
+inner = ImageChops.multiply(ImageChops.offset(ImageChops.invert(deep), 30, 40).filter(ImageFilter.GaussianBlur(34)), deep)
+tint(canvas, (150, 40, 90), inner, 0.55)
 
 icon = Image.open(ICON).convert('RGBA')
 iw = round(icon.width * ICON_H / icon.height)
@@ -43,7 +59,7 @@ clip = hole.copy()
 ImageDraw.Draw(clip).rectangle((0, 0, W, CY), fill=255)
 alpha = ImageChops.multiply(layer.getchannel('A'), clip)
 shadow = ImageChops.multiply(ImageChops.offset(alpha, 30, 44).filter(ImageFilter.GaussianBlur(32)), clip)
-canvas.paste(Image.new('RGB', (W, W), (120, 25, 70)), (0, 0), shadow.point(lambda v: v * 0.5))
+tint(canvas, (120, 25, 70), shadow, 0.5)
 canvas.paste(layer.convert('RGB'), (0, 0), alpha)
 
 a = np.asarray(alpha) > 8
