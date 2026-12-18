@@ -117,3 +117,5 @@
 - [x] Story Nataru: kembali ke foto Diskon 30% Nataru (pemilik: "ini yang benar"), foto topi Santa tampak samping dilepas
 - [x] Story Nataru Topi Santa: foto topi Santa tampak samping dipasang lagi di samping Story Nataru 30%, header dan pita sama dengan feed pada potongan 3:4
 - [x] Story Nataru Kuku Natal: foto kuku merah marun motif Natal menggantikan story topi Santa; Story Nataru 30% tetap
+- [x] Sampul highlight Instagram Nail Art: simbol botol kutek lucu di latar pink, di Cewek Terbaru
+- [x] Highlight Nail Art: tanpa bintang (hanya botol kutek, pita dan hati)

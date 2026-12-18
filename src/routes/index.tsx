@@ -33,6 +33,7 @@ import videoMajalah from "@/assets/ggs-beauty-hari-ini-grid.mp4";
 import storyPedicure from "@/assets/ggs-beauty-story-pedicure-full.png";
 import storyNataru from "@/assets/ggs-beauty-story-nataru-30.png";
 import storyTotok from "@/assets/ggs-beauty-story-totok-wajah.png";
+import highlightNail from "@/assets/ggs-beauty-highlight-nail-art.png";
 import lokerBeauty from "@/assets/ggs-beauty-loker-terapis-papan-ai.png";
 import papan1 from "@/assets/ggs-beauty-papan-ruang-terapis-1.png";
 import papan2 from "@/assets/ggs-beauty-papan-ruang-terapis-2.png";
@@ -100,6 +101,7 @@ const CEWEK_TERBARU: Poster[] = [
   { label: "Story Pedicure", src: storyPedicure, file: "ggs-beauty-story-pedicure-full-HD.png", height: 3840, alt: "Story 9:16 GGS Beauty: foto penuh karyawan bermasker hijau tosca dan blazer pink melakukan pedicure dengan alat bor kuku elektrik pada kaki pelanggan, tanpa bayangan atau gradasi di atas, dengan logo Beauty dan kontak asli; seluruh isi penting aman dalam crop kisi 3:4 untuk sampul feed" },
   { label: "Story Nataru 30%", src: storyNataru, file: "ggs-beauty-story-nataru-30-HD.png", height: 3840, alt: "Story 9:16 GGS Beauty: foto penuh karyawan bertopi Santa menghias ranting bunga sakura dengan lonceng emas, bola Natal dan boneka salju, tulisan Diskon 30% Nataru, dengan logo Beauty dan pita bawah berisi Instagram dan nomor WhatsApp" },
   { label: "Story Totok Wajah", src: storyTotok, file: "ggs-beauty-story-totok-wajah-HD.png", height: 3840, alt: "Story 9:16 GGS Beauty: foto penuh terapis memijat wajah pelanggan yang berbaring dengan krim di dahi dan dagu, tulisan totok wajah di tengah, dengan logo Beauty dan pita bawah berisi Instagram dan nomor WhatsApp" },
+  { label: "Highlight Nail Art", src: highlightNail, file: "ggs-beauty-highlight-nail-art-HD.png", height: 3840, alt: "Sampul highlight Instagram Nail Art GGS Beauty ukuran 9:16: simbol botol kutek pink lucu berwajah senyum dengan pita pink di tutupnya, dengan dua hati kecil di sampingnya, tanpa bintang, di tengah latar pink polos" },
   { label: "CBD Creambath", src: cbdCreambath, file: "ggs-beauty-cbd-hair-mask-creambath-HD.png", alt: "GGS Beauty CBD Hair Mask & Creambath: rambut sehat, lembut dan berkilau; tangan memegang CBD Keratin Pro Daily Hair Mask di atas rambut cokelat panjang, manfaat menutrisi, melembutkan, melindungi dan mengurangi rambut rusak, Creambath start 80.000, logo bulat dan tulisan Beauty, pita footer asli tanpa kepang" },
   { label: "Treat Your Nails", src: treatNails, file: "ggs-beauty-treat-your-nails-HD.png", alt: "GGS Beauty Treat Your Nails: cari nail art yang pas untuk kamu, percayakan pada ahlinya; foto penuh kuku pink mengilap, label Hasil Tahan Lama, Trendy Design dan Suasana Relaks, promo mulai 35.000, logo bulat dan tulisan Beauty, pita footer asli tanpa kepang" },
   { label: "Nail Art 1", src: nailArt1, file: "ggs-beauty-nail-art-01-HD.png", alt: "GGS Beauty Nail Art slide 1: dua tangan berkuku merah marun berkilau memegang kartu Press on Nails GGS Beauty berisi sepuluh kuku tempel nude pink cat eye dengan hiasan bunga perak, foto penuh sampai tepi dengan logo dan footer GGS Beauty" },
