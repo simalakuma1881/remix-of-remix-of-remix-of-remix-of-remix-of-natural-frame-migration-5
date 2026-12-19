@@ -127,3 +127,4 @@
 - [x] Highlight MeniPedi: sampul highlight 1:1 gaya sama, simbol baskom rendam 3D lucu dengan kaki dan tangan berkuku pink
 - [x] Highlight Salon: sampul highlight 1:1 gaya sama, simbol rumah salon 3D lucu (untuk foto tempat dan ruangan salon)
 - [x] Highlight Massage, Make Up dan Grand Opening: tiga sampul highlight 1:1 gaya sama (botol minyak pijat, lipstik, terompet pesta 3D lucu)
+- [x] Profil Instagram: logo Beauty di lingkaran bergerigi yang sama dengan sampul highlight (1:1)
