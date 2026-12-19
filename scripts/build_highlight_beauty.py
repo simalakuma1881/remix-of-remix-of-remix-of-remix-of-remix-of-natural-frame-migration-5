@@ -11,7 +11,7 @@ ICON, OUTPUT = sys.argv[1:3]
 W = 2160
 RIM, PALE, EDGE = (216, 80, 133), (250, 214, 226), (255, 240, 245)   # footer pink, window pink, torn paper edge
 CY, DISC_R, BUMPS = 1080, 935, 24             # window centre row, radius, scallop count
-# Symbol height and top row; a wide symbol passes smaller values (hair dryer: 1500, 220).
+# Symbol height and top row; a wide symbol passes smaller values (hair dryer: 1500, 220; MeniPedi basin: 1650, 160).
 ICON_H, ICON_TOP = int(os.environ.get('ICON_H', 1700)), int(os.environ.get('ICON_TOP', 125))
 THICK = 26                                    # width of the torn paper edge
 SAFE_R = 1060                                 # just inside the inscribed circle

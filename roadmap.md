@@ -124,3 +124,4 @@
 - [x] Highlight Nail Art: simbol 3D lebih besar yang tampak keluar dari lingkaran bergerigi
 - [x] Highlight Nail Art: lingkaran dilebarkan (pink luar tipis) dan gerigi 3D seperti terobek
 - [x] Highlight Hair: sampul highlight 1:1 gaya sama dengan Highlight Nail Art, simbol pengering rambut 3D lucu
+- [x] Highlight MeniPedi: sampul highlight 1:1 gaya sama, simbol baskom rendam 3D lucu dengan kaki dan tangan berkuku pink
