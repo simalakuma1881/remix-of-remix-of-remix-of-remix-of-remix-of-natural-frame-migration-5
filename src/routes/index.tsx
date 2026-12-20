@@ -52,6 +52,7 @@ import sopSambut from "@/assets/ggs-sop-karyawan-menyambut-pelanggan.png";
 import sopSapaan from "@/assets/ggs-sop-karyawan-kata-sapaan.png";
 import sopTanggung from "@/assets/ggs-sop-karyawan-tanggung-jawab-sanksi.png";
 import contactCenter from "@/assets/ggs-contact-center-beauty-barber.png";
+import jamBuka from "@/assets/ggs-jam-buka-beauty-barber.png";
 import notaNail from "@/assets/ggs-beauty-nota-nail-art-a4.png";
 import formulirCustomer from "@/assets/ggs-beauty-formulir-customer-a4.png";
 import { PakemCowok } from "@/components/pakem-cowok";
@@ -131,6 +132,7 @@ const CEWEK_TERBARU: Poster[] = [
 ];
 
 const CONTACT: Poster[] = [
+  { label: "Jam Buka", src: jamBuka, file: "ggs-jam-buka-beauty-barber-HD.png", alt: "We Are Open, jam buka GGS Beauty dan GGS Barber: foto ruang salon GGS Beauty, setiap hari 09.00 – 21.00, dan foto ruang GGS Barber, Minggu 08.00 – 22.00, dengan header dan footer gabungan" },
   { label: "Contact Center", src: contactCenter, file: "ggs-contact-center-beauty-barber-HD.png", alt: "Contact Center GGS Beauty dan GGS Barber: kode QR WhatsApp, GGS Beauty WA 0823-4277-7723 Instagram @ggsbeauty.hair.co, GGS Barber WA 0813-3335-9200 Instagram @hairstudio.ggs.grt" },
 ];
 
